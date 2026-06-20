@@ -5,9 +5,9 @@
   <remove-project name="LineageOS/android_vendor_qcom_opensource_vibrator" />
 
   <!-- Device trees -->
-  <project name="C1014/android_device_oneplus_giulia" path="device/oneplus/giulia" revision="12.4" remote="github" />
-  <project name="C1014/android_device_oneplus_giuliac" path="device/oneplus/giuliac" revision="12.4" remote="github" />
-  <project name="C1014/android_device_oneplus_sm8650-common" path="device/oneplus/sm8650-common" revision="12.4" remote="github" />
+  <project name="C1014/android_device_oneplus_giulia" path="device/oneplus/giulia" revision="16.2" remote="github" />
+  <project name="C1014/android_device_oneplus_giuliac" path="device/oneplus/giuliac" revision="16.2" remote="github" />
+  <project name="C1014/android_device_oneplus_sm8650-common" path="device/oneplus/sm8650-common" revision="16.2" remote="github" />
 
   <!-- Vendor trees -->
   <project name="aosp-for-giulia/proprietary_vendor_oneplus_giulia" path="vendor/oneplus/giulia" revision="lineage-23.2" remote="github" />
@@ -15,9 +15,9 @@
   <project name="aosp-for-giulia/proprietary_vendor_oneplus_sm8650-common" path="vendor/oneplus/sm8650-common" revision="16.2" remote="github" />
 
   <!-- Kernel -->
-  <project name="aosp-for-giulia/android_kernel_oneplus_sm8650" path="kernel/oneplus/sm8650" revision="lineage-23.2" remote="github" />
+  <project name="C1014/android_kernel_oneplus_sm8650" path="kernel/oneplus/sm8650" revision="16.2" remote="github" />
   <project name="aosp-for-giulia/android_kernel_oneplus_sm8650-devicetrees" path="kernel/oneplus/sm8650-devicetrees" revision="lineage-23.2" remote="github" />
-  <project name="aosp-for-giulia/android_kernel_oneplus_sm8650-modules" path="kernel/oneplus/sm8650-modules" revision="16.2" remote="github" />
+  <project name="C1014/android_kernel_oneplus_sm8650-modules" path="kernel/oneplus/sm8650-modules" revision="16.2" remote="github" />
 
   <!-- Hardware sources -->
   <project name="aosp-for-giulia/android_hardware_oplus" path="hardware/oplus" revision="16.2" remote="github" />
@@ -30,6 +30,6 @@
   <project name="kenway214/packages_apps_GameBar" path="packages/apps/GameBar" revision="lineage-23.2" remote="github" />
 
   <!-- Private keys -->
-  <project name="C1014/android_vendor_matrixx-priv" path="vendor/matrixx-priv" revision="12.4" remote="github" />
+  <project name="C1014/android_vendor_matrixx-priv" path="vendor/matrixx-priv" revision="16.2" remote="github" />
 
 </manifest>
